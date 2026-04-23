@@ -1,3 +1,6 @@
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/41917b67-3983-4796-893d-f4a2e64ebdd7" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/2f1537dc-d00a-4343-986d-eee4398cd02d" />
+
 Safe Step – Smart Wearable Safety & Health Monitoring System
 📌 Project Overview
 
